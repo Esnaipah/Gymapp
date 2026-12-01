@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- barra -->
+    <path android:fillColor="#F2EFEA" android:pathData="M30,52.5h48v3h-48z" />
+    <!-- discs -->
+    <path android:fillColor="#F2EFEA" android:pathData="M33,40h5a1.5,1.5 0,0 1,1.5 1.5v25a1.5,1.5 0,0 1,-1.5 1.5h-5a1.5,1.5 0,0 1,-1.5 -1.5v-25a1.5,1.5 0,0 1,1.5 -1.5z" />
+    <path android:fillColor="#F2EFEA" android:pathData="M70,40h5a1.5,1.5 0,0 1,1.5 1.5v25a1.5,1.5 0,0 1,-1.5 1.5h-5a1.5,1.5 0,0 1,-1.5 -1.5v-25a1.5,1.5 0,0 1,1.5 -1.5z" />
+    <!-- punts de sèries -->
+    <path android:fillColor="#F2EFEA" android:pathData="M46,76m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path android:fillColor="#F2EFEA" android:pathData="M54,76m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+    <path android:fillColor="#E2956B" android:pathData="M62,76m-3,0a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>
