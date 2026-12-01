@@ -99,7 +99,8 @@ class LogicTest {
         assertEquals(6, r.maxWeightReps)
         assertEquals(1280.0, r.bestVolume, 0.001)
 
-        val today = listOf(LoggedSet(85.0, 6), LoggedSet(80.0, 9))
+        // 85×6 + 85×6 + 80×9 = 1740 kg > 1280 kg
+        val today = listOf(LoggedSet(85.0, 6), LoggedSet(85.0, 6), LoggedSet(80.0, 9))
         val got = Calc.newRecords(history, today)
         assertTrue(RecordType.MAX_WEIGHT in got)
         assertTrue(RecordType.E1RM in got)
